@@ -1,0 +1,14 @@
+# General
+.env
+.env.local
+*.log
+.DS_Store
+
+# Smart Contract
+artifacts/
+cache/
+typechain-types/
+
+# VS Code
+.vscode/
+.idea/
